@@ -1,1 +1,5 @@
-Welcome to the nofetan.github.io wiki!
+nofetan.github.io 개발 / 포스트 작성에 대한 안내 문서입니다.
+
+---
+
+힘내봅시당 **(ง'̀-'́)ง**
