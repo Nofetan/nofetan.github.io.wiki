@@ -1,4 +1,4 @@
-nofetan.github.io 개발 / 포스트 작성에 대한 안내 문서입니다.
+nofetan.github.io **개발** / **포스트 작성**에 대한 안내 문서입니다.
 
 ---
 
